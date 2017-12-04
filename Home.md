@@ -13,7 +13,7 @@ This will just be the units I foresee using
 * Mass (g, kg, oz, lbs)
 * Temperature (C, F)
 * Distance (mi, km)
-* Currency (EUR, GBP, USD, JPY)
+* Currency (EUR, GBP, USD, CAD)
 
 ### Counter List
 
@@ -22,3 +22,7 @@ This will just be the units I foresee using
 * count can be incremented and decremented
 
 ## Potential Additional Features
+
+* Reorder items
+* Conversion history list
+* saving current settings
